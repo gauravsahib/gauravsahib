@@ -36,6 +36,7 @@ Executing an engineering sprint targeting modern LLM inference bottlenecks:
 
 ## 🔗 Connect & Collaborate
 
-- **GitHub:**[@kaintsahib](https://github.com/kaintsahib)
-- **LinkedIn:**[https://www.linkedin.com/in/gaurav-sahib-635136339/]
-- **X (Twitter):**[https://x.com/KaintSahib_7866]
+- **Email:** [gaurav.gpukernel@gmail.com](mailto:gaurav.gpukernel@gmail.com)
+- **GitHub:** [github.com/gauravsahib](https://github.com/gauravsahib)
+- **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+- **X (Twitter):** [@gaurav_sahib](https://x.com/gaurav_sahib)
